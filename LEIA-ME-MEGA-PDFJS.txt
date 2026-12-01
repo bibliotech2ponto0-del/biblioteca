@@ -1,0 +1,15 @@
+BIBLIOTECH — INTEGRAÇÃO DO ACERVO MEGA + PDF.JS
+
+As pastas compartilhadas foram configuradas nesta ordem, confirmada pelo responsável pelo acervo:
+1. Livros: https://mega.nz/folder/OjxFUCCL#N9bsIt_eiAfjhDfUa1OL5w
+2. Mangás: https://mega.nz/folder/rnQXEQSB#VwtPGsJFeLfrM2PIuE7jeQ
+3. HQs: https://mega.nz/folder/rqoTwT6Z#LgpEAM95Vfa1WptmXugHQA
+
+O leitor mega-pdf-reader.js interpreta os caminhos relativos existentes em app.js, remove a pasta de categoria e procura o arquivo/subpastas na pasta MEGA correspondente. A comparação ignora diferenças entre maiúsculas/minúsculas e acentos.
+
+IMPORTANTE:
+- Os nomes e a organização das subpastas no MEGA precisam corresponder aos caminhos do catálogo em app.js.
+- Links de arquivo MEGA já existentes (como Deadpool Samurai) continuam sendo aceitos diretamente.
+- O leitor ainda baixa o arquivo completo para a memória antes de renderizar. O limite experimental de 300 MB permanece para evitar travamentos; não é ainda leitura progressiva por intervalos.
+- Esta integração depende de acesso público aos links compartilhados e da disponibilidade da API do MEGAJS no navegador.
+- Testar ao menos um arquivo de cada pasta/categoria depois de publicar. Não considerar todos os 239 caminhos validados sem executar esses testes.
