@@ -2722,57 +2722,7 @@ const books = [
 
     synopsis:
         'A história acompanha a trajetória de Virgulino Ferreira da Silva, conhecido como Lampião, uma das figuras mais conhecidas do cangaço brasileiro. A narrativa explora a formação de seu bando, os conflitos com as forças policiais e a vida no sertão nordestino. Em meio à violência, às alianças e às disputas de poder, a obra apresenta aspectos do contexto social e histórico que marcou esse período da história do Brasil.'
-},
-
-
- {
-        id: 'Toyko Revengers',
-        type: 'manga',
-        title: 'Toyko Revengers',
-        series: 'Toyko Revengers',
-        volume: '1',
-        author: 'Ken Wakui',
-        genre: ['Comédia', 'Ação', 'gangster', 'Ficção Científica'],
-        cover: 'img/toyko.jpg',
-        year: 'A definir',
-        publisher: 'Panini Comics',
-        pages: 'A definir',
-        language: 'Português',
-        isbn: 'A definir',
-        rating: '—',
-        age: 'Consultar edição',
-        pdf: 'mangás/spy family/SPY X FAMILY VOL.1.PDF',
-        chapters: [
-            {
-                number: 1, // O seu código usa isso para gerar o "Capítulo 01"
-            title: 'Soul Eater Volume 1', 
-            pdf: 'mangás/spy family/SPY X FAMILY VOL.01.PDF'
-            },
-            {
-                number: 2, // O seu código usa isso para gerar o "Capítulo 01"
-            title: 'Soul Eater Volume 2', 
-            pdf: 'mangás/spy family/SPY X FAMILY VOL.02.PDF'
-            },
-            {
-                number: 3, // O seu código usa isso para gerar o "Capítulo 01"
-            title: 'Soul Eater Volume 3', 
-            pdf: 'mangás/spy family/SPY X FAMILY VOL.03.PDF'
-            },
-            {
-                number: 4, // O seu código usa isso para gerar o "Capítulo 01"
-            title: 'Soul Eater Volume 4', 
-            pdf: 'mangás/spy family/SPY X FAMILY VOL.04.PDF'
-            }
-        ],
-
-
-        description: 'Uma comédia de espionagem sobre uma família falsa que esconde segredos extraordinários.',
-
-        synopsis: 'Para cumprir uma missão secreta e impedir um conflito entre nações, o espião Twilight precisa formar uma família de fachada. Ele adota Anya, uma menina que consegue ler pensamentos, e se casa com Yor, uma mulher que leva uma vida dupla como assassina profissional. Sem conhecerem completamente os segredos uns dos outros, os três tentam manter as aparências enquanto enfrentam situações perigosas e momentos inesperadamente afetuosos.'
-    },
-
-
-
+}
 
 ];
 
